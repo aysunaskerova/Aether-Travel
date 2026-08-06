@@ -1,0 +1,352 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.banner{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 80px auto 0 auto;
+    position: relative;
+    gap:50px;
+}
+.banner-imageone{
+    position: relative;
+    height: 450px;
+    flex-shrink: 0;
+    width: 300px;
+
+}
+.banner-imageone img{
+    width: 330px;
+    height: 300px;
+    top: 0;
+    left: 0;
+    border-radius: 15px;
+}
+.banner-imagetwo{
+    position: absolute;
+    left: 70px;
+    top: 190px;
+    z-index: 5;
+
+}
+.banner-imagetwo img{
+    width: 330px;
+    border-radius: 15px;
+    height: 260px;
+}
+.banner-text p{
+   padding-top: 10px;
+    line-height: 1.5;
+    font-size: 18px;
+}
+.banner-text i{
+    color:cornflowerblue;
+}
+
+.banner-text{
+    margin-left: 50px;
+    max-width: 500px;
+}
+.allicons {
+    display: flex;
+    justify-content: center;
+    margin-top: 60px;
+    gap: 100px;
+    text-align: center;
+}
+
+.icon-item {
+    text-align: center;
+}
+
+.allicons i {
+    font-size: 57px;
+    color: steelblue;
+    display: block;
+    margin-bottom: 10px;
+}
+
+span.icon-title {
+    display: block;
+    font-size: 21px;
+    color: steelblue;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+span.icon-desc {
+    display: block;
+    font-size: 17px;
+    color: #444;
+    line-height: 1.5;
+    max-width: 160px;
+    margin: 0 auto;
+}
+.icon-item a {
+    text-decoration: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.icon-arrow {
+    font-size: 18px !important;
+    margin-top: 10px;
+    color: steelblue;
+    transition: transform 0.3s ease;
+}
+
+.icon-item a:hover .icon-arrow {
+    transform: translateX(6px);
+}
+.icon-item a:hover {
+    transform: translateY(-8px);
+}
+
+.icon-item a:hover i {
+    color: #0d3c8e;
+}
+
+.icon-item a:hover span.icon-title {
+    color: #0d3c8e;
+    text-decoration: underline;
+}
+.banner-packages{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap:60px;
+    margin:90px auto 0 auto;
+}
+ .banner-title{
+    height:auto;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+.bannerimages {
+    height: 570px;
+    width: 370px;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 12px;
+}
+.bannerhead{
+    border-top-radius: 12px;
+    background-color: #274168;
+    color: white;
+
+}
+
+.bannerhead h1{
+    line-height: 1.5;
+    font-size: 30px;
+}
+.bannerimages span{
+
+    font-size: 70px;
+    display: block;
+    padding-top:60px;
+    color: #0D1B2E;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.9);
+
+}
+.bannerimages p{
+    font-size: 22px;
+    line-height: 1.3;
+    font-weight: bold;
+ color: #320e0e;
+    padding-top: 7px;
+}
+.bannerimages button{
+
+    margin-top:200px;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color:#274168 ;
+    color: white;
+    font-size: 15px;
+
+}
+.bannerimages button:hover{
+    background-color: #C9A84C;
+    color:#0D1B2E;
+
+}
+.banner-imagemap h1{
+   margin-top:90px;
+    margin-bottom: 20px;
+    font-size: 60px;
+    color: #333526;
+}
+.banner-imagemap{
+    justify-content: center;
+   text-align: center;
+    padding: 0;
+    margin: 0;
+}
+.banner-imagemap img{
+    padding-top:20px ;
+    padding-bottom: 30px;
+    transition: transform 0.4s ease;
+
+}
+
+.banner-imagemap img:hover {
+    transform: scale(1.05);
+}
+/* Tablet - 1024px */
+@media (max-width: 1024px) {
+    .banner {
+        flex-direction: column;
+        align-items: center;
+        margin: 40px auto 0 auto;
+    }
+
+    .banner-imageone {
+        width: 100%;
+        height: 350px;
+    }
+
+    .banner-imageone img {
+        width: 280px;
+        height: 250px;
+    }
+
+    .banner-imagetwo {
+        left: 50px;
+        top: 150px;
+    }
+
+    .banner-imagetwo img {
+        width: 280px;
+        height: 220px;
+    }
+
+    .banner-text {
+        margin-left: 0;
+        max-width: 100%;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .allicons {
+        gap: 50px;
+    }
+
+    .banner-packages {
+        flex-wrap: wrap;
+        gap: 30px;
+    }
+
+    .bannerimages {
+        width: 300px;
+        height: 490px;
+    }
+
+    .banner-imagemap h1 {
+        font-size: 45px;
+    }
+
+    .banner-imagemap img {
+        width: 100%;
+    }
+}
+
+/* Mobil - 768px */
+@media (max-width: 768px) {
+    .banner {
+        flex-direction: column;
+        margin: 30px 15px 0 15px;
+        gap: 20px;
+    }
+
+    .banner-imageone {
+        width: 100%;
+        height: 300px;
+    }
+
+    .banner-imageone img {
+        width: 250px;
+        height: 200px;
+    }
+
+    .banner-imagetwo {
+        left: 30px;
+        top: 120px;
+    }
+
+    .banner-imagetwo img {
+        width: 230px;
+        height: 180px;
+    }
+
+    .banner-text {
+        margin-left: 0;
+        padding: 0 15px;
+        text-align: center;
+    }
+
+    .banner-text p {
+        font-size: 15px;
+    }
+
+    .allicons {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .banner-packages {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bannerimages {
+        width: 90vw;
+        height: 500px;
+    }
+
+    .bannerhead h1 {
+        font-size: 22px;
+    }
+
+    .banner-imagemap h1 {
+        font-size: 32px;
+    }
+
+    .banner-imagemap img {
+        width: 100%;
+    }
+}
+
+/* Kiçik mobil - 480px */
+@media (max-width: 480px) {
+    .banner-imagemap h1 {
+        font-size: 24px;
+    }
+
+    .bannerimages span {
+        font-size: 50px;
+    }
+
+    .bannerimages p {
+        font-size: 16px;
+    }
+
+    .bannerimages button {
+        margin-top: 100px;
+    }
+
+    span.icon-title {
+        font-size: 18px;
+    }
+
+    span.icon-desc {
+        font-size: 14px;
+    }
+}

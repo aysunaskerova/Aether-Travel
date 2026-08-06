@@ -1,0 +1,158 @@
+:root {
+    --primary: #d59b0e;
+    --dark: #22457a;
+    --secondary: #28456a;
+    --white: #ffffff;
+    --gold: #b89021;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cormorant Garamond', serif;
+}
+.interantional-toursvideo{
+    position:relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.video-bg {
+    position: absolute;
+    top: 50%; left: 50%;
+    transform: translate(-50%, -50%);
+    width: 177.78vh;
+    height: 56.25vw;
+    min-width: 100%;
+    min-height: 100%;
+}
+
+.video-bg iframe {
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+}
+.content {
+    position: relative;
+    z-index: 2;
+    color: white;
+    text-align: center;
+    top: 50%;
+    transform: translateY(-50%);
+    margin-top:100px;
+}
+.content h1{
+font-size: 50px;
+
+}
+.content p{
+    font-size: 35px;
+}
+.alldestinations{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+.destinationimg {
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+}
+
+.destinationimg img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.countryname {
+    position: absolute;
+    bottom: 15px;
+    left: 15px;
+    z-index: 2;
+}
+
+.countryname h1 {
+    color: white;
+    font-size: 25px;
+    font-weight: bold;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+}
+.destinationimg:hover {
+    transform: translateY(-10px);
+}
+/* Tablet - 1024px */
+@media (max-width: 1024px) {
+    .alldestinations {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .content h1 {
+        font-size: 38px;
+    }
+
+    .content p {
+        font-size: 25px;
+    }
+}
+
+/* Mobile - 768px */
+@media (max-width: 768px) {
+    .alldestinations {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+        margin: 30px auto;
+    }
+
+    .content h1 {
+        font-size: 28px;
+    }
+
+    .content p {
+        font-size: 18px;
+    }
+
+    .destinationimg img {
+        height: 180px;
+    }
+
+    .countryname h1 {
+        font-size: 18px;
+    }
+}
+
+/* Kiçik mobile - 480px */
+@media (max-width: 480px) {
+    .alldestinations {
+        grid-template-columns: repeat(1, 1fr);
+    }
+
+    .content h1 {
+        font-size: 22px;
+    }
+
+    .content p {
+        font-size: 15px;
+    }
+
+    .destinationimg img {
+        height: 200px;
+    }
+
+    .countryname h1 {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,284 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.destinationimage {
+    position: relative;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    z-index: 2;
+    margin-bottom: 100px;
+    border-bottom-left-radius: 300px;
+    border-bottom-right-radius: 300px;
+
+}
+.destination-home{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 14px;
+    z-index: 1;
+    text-align: center;
+}
+.destination-home a{
+    text-decoration:none ;
+}
+.destination-home a,
+.destination-home span,
+.destination-home i {
+    color: white;
+    font-size: 18px;
+}
+.destination-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    border-bottom-left-radius: 300px;
+    border-bottom-right-radius: 300px;
+    z-index: 0;
+}
+.rightdestination a{
+    text-decoration: none;
+}
+.destinationimage h1 {
+    position: relative;
+    z-index: 1;
+    margin-left: 600px;
+    justify-content: center;
+    color: white;
+    font-size: 45px;
+
+}
+
+.destination {
+    max-width: 1200px;
+    margin: 60px auto 50px auto;
+    display: flex;
+    gap:30px;
+    padding: 0 40px;
+}
+
+.left-img {
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    gap: 25px;
+    padding-right: 20px;
+    margin-bottom: 15px;
+    border-radius: 16px;
+    background-color: rgba(184, 144, 33, 0.18);
+    border: 1px solid rgba(201, 168, 76, 0.3);
+}
+
+.left-img img {
+    height: 220px;
+    width: 300px;
+
+
+}
+
+.card-body h2 {
+    font-size: 27px;
+    padding-bottom: 3px;
+    color: #0D1B2E;
+
+
+}
+
+.card-body span {
+    font-size: 20px;
+    padding-bottom: 3px;
+    color: #0D1B2E;
+
+
+}
+
+.card-body p {
+    font-size: 20px;
+    padding-bottom: 2px;
+    padding-top: 6px;
+    color: #0D1B2E;
+
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.card-footer button {
+    padding: 8px 15px;
+    margin-right: 5px;
+    border-radius: 5px;
+    font-size: 15px;
+    background-color: rgba(13, 27, 46, 0.85);
+    border: 1px solid rgba(201, 168, 76, 0.10);
+    color: rgba(255, 255, 255, 0.84);
+}
+
+.card-body h4 {
+    font-size: 23px;
+    color: #cc9b15;
+}
+
+.rightdestination {
+    border-radius: 16px;
+    background-color: rgba(184, 144, 33, 0.18);
+    border: 1px solid rgba(201, 168, 76, 0.3);
+    height: 330px;
+    width: 430px;
+    margin-top: 150px;
+
+
+}
+
+.rightdestination h1 {
+    margin-left: 20px;
+    padding-top: 20px;
+    color: #0D1B2E;
+    font-size: 33px;
+}
+
+.right-text h3 {
+    color: #0D1B2E;
+    margin-left: 20px;
+}
+
+.right-text button {
+    display: block;
+    border-radius: 5px;
+    margin: 20px 20px;
+    font-size: 20px;
+    padding: 5px 15px;
+    background-color: rgba(13, 27, 46, 0.85);
+    border: 1px solid rgba(201, 168, 76, 0.10);
+    color: rgba(255, 255, 255, 0.84);
+
+
+}
+
+.card-footer button:hover,
+.right-text button:hover {
+    color: #0D1B2E;
+    border: 1px solid rgba(201, 168, 76, 0.20);
+    background-color: rgba(184, 144, 33, 0.50);
+}
+ hr{
+     border: none;
+     border-top: 1px solid rgba(201, 168, 76, 0.3);  /* qızılı incə xətt */
+     margin: 15px 30px 10px 20px
+}
+.right-text p{
+    color: #0D1B2E;
+    font-size: 20px;
+    margin-left: 20px;
+    padding-bottom: 10px;
+}
+.right-text span{
+    color: #0D1B2E;
+    font-size: 20px;
+    margin-left: 20px;
+}
+/* ========== TABLET (1024px) ========== */
+@media (max-width: 1024px) {
+    .destination {
+        gap: 40px;
+        padding: 0 20px;
+    }
+
+    .left-img img {
+        width: 220px;
+        height: 180px;
+    }
+
+    .rightdestination {
+        width: 300px;
+        margin-top: 80px;
+    }
+}
+
+/* ========== MOBİL (768px) ========== */
+@media (max-width: 768px) {
+    .destination {
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .left-img {
+        gap: 15px;
+    }
+
+    .left-img img {
+        width: 160px;
+        height: 160px;
+    }
+
+    .card-body h2 { font-size: 22px; }
+    .card-body span { font-size: 17px; }
+    .card-body p { font-size: 17px; }
+    .card-body h4 { font-size: 20px; }
+
+    .rightdestination {
+        width: 100%;
+        height: auto;
+        margin-top: 0;
+        padding-bottom: 20px;
+    }
+
+    .destinationimage {
+        border-bottom-left-radius: 100px;
+        border-bottom-right-radius: 100px;
+        height: 300px;
+        margin-bottom: 50px;
+    }
+
+    .destinationimage h1 {
+        margin-left: 0;
+        text-align: center;
+        width: 100%;
+        font-size: 32px;
+    }
+}
+
+/* ========== KİÇİK MOBİL (480px) ========== */
+@media (max-width: 480px) {
+    .left-img {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .left-img img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .card-footer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .destinationimage {
+        border-bottom-left-radius: 50px;
+        border-bottom-right-radius: 50px;
+        height: 250px;
+    }
+
+    .destinationimage h1 {
+        font-size: 26px;
+    }
+}
+

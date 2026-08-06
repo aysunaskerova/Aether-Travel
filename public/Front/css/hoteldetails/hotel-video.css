@@ -1,0 +1,87 @@
+:root {
+    --primary: #C9A84C;
+    --dark: #0D1B2E;
+    --secondary: #28456a;
+    --white: #ffffff;
+    --light: whitesmoke;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.hotel-detail-video{
+    max-width: 1300px;
+    margin: 50px auto 20px auto;
+    padding: 0 20px;
+
+}
+.hotel-video-hero{
+    display: flex;
+    margin-bottom: 45px;
+    margin-top:50px;
+}
+
+.hotel-video{
+    flex: 0 0 380px;
+    height: 260px;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+.hotel-details-text {
+    flex: 1;
+    padding-top: 5px;
+    margin-left: 20px;
+}
+.hotel-text-short {
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.hotel-text-full {
+    display: block;
+    overflow: visible;
+}
+.hotelplay{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 45px;
+
+}
+
+.hotelplay{
+    color: white;
+    font-size: 45px;
+}
+
+.hotelplay:hover{
+    color: #142845;
+
+}
+.hotel-details-text h2{
+    font-size: 30px;
+    color: #0D1B2E;
+}
+.hotel-details-text p{
+    line-height: 1.5;
+    color: #060b12;
+    font-size: 20px;
+}
+#readMoreBtn{
+    color: #444444;
+}

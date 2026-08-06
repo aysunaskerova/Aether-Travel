@@ -1,0 +1,316 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.why-us-container {
+    text-align: center;
+    margin-top: 40px;
+    width: 100%;
+}
+
+.why-us-container h1 {
+    padding-top: 40px;
+    font-size: 40px;
+    font-weight: 600;
+    color: #5C3D2E;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+}
+
+.why-us-container p {
+    font-size: 20px;
+    padding-top: 20px;
+    width: 60%;
+    margin-left: auto;
+    margin-right: auto;
+    color: #5C3D2E;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+    font-weight: 600;
+}
+
+.why-us-cardimgone {
+    background-repeat: no-repeat;
+    display: flex;
+    width: 50%;
+    height: 500px;
+    border-radius: 12px;
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+    margin:30px auto 0 auto;
+    gap: 20px;
+}
+
+.destination-card,
+.greece-card,
+.london-card {
+    width: 350px;
+    height: 600px;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+}
+
+.card-slider {
+    position: relative;
+    width: 100%;
+    height: 400px;
+    padding-bottom: 10px;
+}
+
+.slide {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: none;
+}
+
+.slide.active {
+    display: block;
+}
+
+.prev,
+.next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: auto;
+    padding: 10px 14px;
+    color: #1c375a;
+    font-weight: bold;
+    font-size: 20px;
+    border-radius: 3px;
+    user-select: none;
+    -webkit-user-select: none;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.next {
+    right: 0;
+}
+.category{
+    font-size: 25px;
+    line-height: 1.3;
+    padding-top:15px;
+    font-weight: bold;
+    color: #0D1B2E;
+
+}
+.card-info h2{
+    font-size:23px;
+    color: #0D1B2E;
+    padding-bottom: 8px;
+}
+.card-info p{
+    font-size: 18px;
+ color: #141417;
+    padding-bottom: 10px;
+
+}
+.explore-btn{
+    border-radius: 20px;
+    padding: 12px 25px;
+    background-color:steelblue;
+    border:none;
+    color:white;
+    font-size: 15px;
+    font-weight: bolder;
+}
+.explore-btn:hover{
+    background-color: #C9A84C;
+    color:#0D1B2E;
+}
+.video-img{
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 70vh;
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    align-items: center;
+    border-radius: 120px;
+    justify-content: center;
+    flex-direction: column;
+
+}
+.video h1{
+    font-size: 40px;
+    text-align: center;
+    padding-bottom:5px;
+    color: white;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+}
+.video p{
+    text-align: center;
+    color: white;
+    font-size:20px;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+    width: 40%;
+
+}
+
+.play svg {
+    width: 80px;
+    height: 85px;
+    fill: #c8bbea;
+    text-align: center;
+
+
+}
+.play svg:hover{
+    fill: #e4ddd0;
+}
+
+.play {
+    position: absolute;
+    top: 50%;
+    left: 42%;
+    transform: translate(100%, 100%);
+}
+/* ========== TABLET (1024px) ========== */
+@media (max-width: 1024px) {
+    .card {
+        gap: 15px;
+        padding: 0 20px;
+    }
+
+    .destination-card,
+    .greece-card,
+    .london-card {
+        width: 300px;
+        height: 550px;
+    }
+
+    .card-slider {
+        height: 350px;
+    }
+
+    .why-us-container h1 {
+        font-size: 34px;
+    }
+
+    .why-us-container p {
+        width: 80%;
+        font-size: 18px;
+    }
+
+    .video h1 {
+        font-size: 34px;
+    }
+
+    .video p {
+        width: 60%;
+        font-size: 18px;
+    }
+}
+
+/* ========== MOBİL (768px) ========== */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        align-items: center;
+        gap: 30px;
+        padding: 0 15px;
+    }
+
+    .destination-card,
+    .greece-card,
+    .london-card {
+        width: 90%;
+        height: 550px;
+    }
+
+    .card-slider {
+        height: 350px;
+    }
+
+    .why-us-container h1 {
+        font-size: 28px;
+    }
+
+    .why-us-container p {
+        width: 90%;
+        font-size: 16px;
+    }
+
+    .video-img {
+        height: 70vh;
+    }
+
+    .video h1 {
+        font-size: 26px;
+        padding: 0 20px;
+    }
+
+    .video p {
+        width: 80%;
+        font-size: 16px;
+    }
+
+    .play {
+        left: 50%;
+        transform: translate(-50%, 50%);
+    }
+}
+@media (max-width: 768px) {
+    .video-img {
+        border-radius: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .video-img {
+        border-radius: 20px;
+    }
+}
+/* ========== KİÇİK MOBİL (480px) ========== */
+@media (max-width: 480px) {
+    .destination-card,
+    .greece-card,
+    .london-card {
+        width: 100%;
+        height: 500px;
+    }
+
+    .card-slider {
+        height: 300px;
+    }
+
+    .why-us-container h1 {
+        font-size: 24px;
+    }
+
+    .why-us-container p {
+        width: 95%;
+        font-size: 15px;
+    }
+
+    .video h1 {
+        font-size: 22px;
+    }
+
+    .video p {
+        width: 90%;
+        font-size: 15px;
+    }
+
+    .explore-btn {
+        padding: 10px 18px;
+        font-size: 14px;
+    }
+}
+section {
+    animation: fadeIn 0.8s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

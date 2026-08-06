@@ -1,0 +1,185 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    padding-top: 0;
+    background-attachment: fixed;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    isolation: isolate;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(to bottom,
+    rgba(255, 255, 255, 0.85),
+    rgba(255, 255, 255, 0.85),
+    rgba(255, 255, 255, 0.75)
+    );
+    z-index: -1;
+}
+
+body > *:not(nav) {
+    position: relative;
+    z-index: 1;
+}
+
+.slideshow-container {
+    width: 100%;
+    position: relative;
+    z-index: 10;
+    height: 100vh;
+    overflow: hidden;
+    margin-top: -70px;
+}
+.right-button a{
+    text-decoration: none;
+}
+.slides {
+    width: 100%;
+    height: 100vh;
+}
+
+.hero-slide {
+    display: flex;
+    position: relative;
+    align-items: center;
+    justify-content: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 100vh;
+    min-height: 600px;
+    z-index: 10;
+    animation: zoomIn 7s ease-in-out forwards;
+}
+
+.home-content {
+    text-align: center;
+    width: 70%;
+}
+
+.home-content h1 {
+    color: #f3ebe1;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+    font-size: 51px;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.home-content p {
+    color: #f3ebe1;
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.6);
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 30px;
+    font-style: italic;
+}
+
+.plane-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: -1;
+    overflow: hidden;
+}
+
+.plane-container i {
+    color: rgba(39, 65, 104, 0.4);
+    font-size: 25px;
+}
+
+.naviqation {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 23px;
+    padding: 15px 20px;
+    cursor: pointer;
+    border-radius: 7px;
+    display: block;
+    border-color: #C9A84C;
+    background-color: #0D1B2E;
+    color: #f8b803;
+    box-shadow: 0 0 10px #C9A84C, 0 0 20px #C9A84C;
+    animation: glow 1.5s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from { box-shadow: 0 0 10px #C9A84C; }
+    to   { box-shadow: 0 0 10px #C9A84C, 0 0 40px #C9A84C; }
+}
+
+.naviqation i {
+    font-size: 20px;
+}
+
+.plane {
+    position: absolute;
+    color: rgba(234, 89, 89, 0.76) !important;
+    font-size: 30px !important;
+    animation: fly 8s linear infinite;
+    top: 50%;
+}
+
+.plane:nth-child(1) { top: 10%; animation-delay: 0s; }
+.plane:nth-child(2) { top: 30%; animation-delay: 2s; }
+.plane:nth-child(3) { top: 45%; animation-delay: 4s; }
+.plane:nth-child(4) { top: 60%; animation-delay: 6s; }
+.plane:nth-child(5) { top: 80%; animation-delay: 1s; }
+
+@keyframes fly {
+    0%   { left: -100px; }
+    100% { left: 110%; }
+}
+
+@keyframes zoomIn {
+    from { transform: scale(1); }
+    to   { transform: scale(1.1); }
+}
+
+/* ========== TABLET (1024px) ========== */
+@media (max-width: 1024px) {
+    .hero-slide { height: 100vh; min-height: 500px; }
+    .home-content { width: 85%; }
+    .home-content h1 { font-size: 40px; }
+    .home-content p { font-size: 24px; }
+    .naviqation { font-size: 20px; padding: 12px 18px; }
+}
+
+/* ========== MOBİL (768px) ========== */
+@media (max-width: 768px) {
+    .hero-slide { height: 100vh; min-height: 450px; }
+    .home-content { width: 90%; }
+    .home-content h1 { font-size: 30px; }
+    .home-content p { font-size: 20px; }
+    .naviqation { font-size: 17px; padding: 11px 16px; }
+    .right-button { text-align: center; }
+}
+
+/* ========== KİÇİK MOBİL (480px) ========== */
+@media (max-width: 480px) {
+    .hero-slide { height: 100vh; min-height: 400px; }
+    .home-content { width: 95%; }
+    .home-content h1 { font-size: 24px; }
+    .home-content p { font-size: 16px; }
+    .naviqation { font-size: 14px; padding: 9px 14px; }
+}
+
+/* ========== ÇOX KİÇİK MOBİL (360px) ========== */
+@media (max-width: 360px) {
+    .home-content h1 { font-size: 20px; }
+    .home-content p { font-size: 14px; }
+    .naviqation { font-size: 13px; padding: 8px 12px; }
+}

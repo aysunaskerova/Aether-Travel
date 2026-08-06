@@ -1,0 +1,300 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Cormorant Garamond', serif;
+}
+
+.packages {
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 400px;
+    align-items: center;
+    display: flex;
+    position: relative;
+    z-index: 2;
+    margin-bottom: 100px;
+    border-bottom-left-radius: 100px;
+    border-bottom-right-radius: 100px;
+}
+.packages-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    border-bottom-left-radius: 300px;
+    border-bottom-right-radius: 300px;
+    z-index: 0;
+}
+
+.packages h1 {
+    position: relative;
+    justify-content: center;
+    color: white;
+    font-size: 40px;
+    width: 50%;
+    padding-left: 60px;
+}
+
+.packageslist {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    max-width: 1300px;
+    margin: 60px auto;
+    padding: 0 20px;
+}
+
+.packageslistimg {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    width: 100%;
+}
+
+.imgpackages {
+    position: relative;
+}
+
+.imgpackages img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.badge {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(255, 255, 255, 0.97);
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 15px;
+    color: rgba(58, 34, 3, 0.95);
+}
+
+.card-body {
+    padding: 16px;
+}
+
+.location {
+    font-size: 13px;
+    color: #666;
+    margin-bottom: 6px;
+}
+
+.card-title {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: #1a1a1a;
+}
+
+.card-desc {
+    font-size: 14px;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #eee;
+    margin: 10px 0;
+}
+
+.tourDate {
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding: 3px 6px;
+    font-size: 12px;
+    margin-left: 6px;
+}
+
+.card-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 12px;
+}
+
+.card-footer small {
+    font-size: 12px;
+    color: #888;
+}
+
+.card-footer h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+}
+.card-footer a{
+    text-decoration: none;
+    color:white;
+}
+.packages-button {
+    background-color: #1e3a5f;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    font-family: 'Cormorant Garamond', serif;
+    transition: background 0.3s;
+}
+.packages-button:hover a {
+    color: #121e2e;
+}
+.packages-button:hover {
+    background-color: #c9a96e;
+    transition: background 0.3s, color 0.3s;
+}
+
+.packages-pagination {
+    text-align: center;
+    margin-bottom: 60px;
+    margin-top: 30px;
+}
+
+.packages-pagination a {
+    font-size: 40px;
+    text-decoration: none;
+    color: #0D1B2E;
+    border: 1px solid gray;
+    margin: 0 4px;
+    border-radius: 5px;
+    padding: 5px 12px;
+}
+
+.packages-pagination a:hover {
+    background-color: #0D1B2E;
+    color: white;
+    border-color: #0D1B2E;
+}
+
+/* ===== TABLET (1024px) ===== */
+@media (max-width: 1024px) {
+    .packageslist {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0 30px;
+    }
+
+    .packages {
+        height: 300px;
+        margin-bottom: 60px;
+        border-bottom-left-radius: 60px;
+        border-bottom-right-radius: 60px;
+    }
+
+    .packages h1 {
+        font-size: 32px;
+        width: 70%;
+    }
+
+    .packages-pagination a {
+        font-size: 30px;
+        padding: 4px 10px;
+    }
+}
+
+/* ===== KİÇİK TABLET (768px) ===== */
+@media (max-width: 768px) {
+    .packageslist {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 15px;
+        padding: 0 15px;
+        margin: 30px auto;
+    }
+
+    .packages {
+        height: 250px;
+        margin-bottom: 40px;
+        border-bottom-left-radius: 40px;
+        border-bottom-right-radius: 40px;
+    }
+
+    .packages h1 {
+        font-size: 26px;
+        width: 80%;
+        padding-left: 30px;
+    }
+
+    .card-title {
+        font-size: 18px;
+    }
+
+    .imgpackages img {
+        height: 180px;
+    }
+
+    .packages-pagination a {
+        font-size: 24px;
+        padding: 3px 8px;
+    }
+}
+
+/* ===== MOBİL (600px) ===== */
+@media (max-width: 600px) {
+    .packageslist {
+        grid-template-columns: 1fr;
+        padding: 0 15px;
+    }
+
+    .packages {
+        height: 220px;
+        margin-bottom: 30px;
+        border-bottom-left-radius: 30px;
+        border-bottom-right-radius: 30px;
+    }
+
+    .packages h1 {
+        font-size: 22px;
+        width: 90%;
+        padding-left: 20px;
+    }
+
+    .card-body {
+        padding: 12px;
+    }
+
+    .card-title {
+        font-size: 16px;
+    }
+
+    .card-desc {
+        font-size: 13px;
+    }
+
+    .packages-button {
+        padding: 8px 14px;
+        font-size: 13px;
+    }
+
+    .packages-pagination a {
+        font-size: 20px;
+        padding: 3px 7px;
+        margin: 0 2px;
+    }
+}
+
+/* ===== KİÇİK MOBİL (400px) ===== */
+@media (max-width: 400px) {
+    .packages h1 {
+        font-size: 18px;
+        width: 100%;
+        padding-left: 15px;
+    }
+
+    .imgpackages img {
+        height: 160px;
+    }
+
+    .packages-pagination a {
+        font-size: 16px;
+        padding: 2px 6px;
+    }
+}
